@@ -17,18 +17,8 @@ st.markdown(
     <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
     :root { --ink:#132c3a; --muted:#607480; --sea:#087e83; --gold:#d7a85b; --paper:#f5f4ef; }
-    .stApp,
-    [data-testid="stAppViewContainer"],
-    [data-testid="stMain"],
-    [data-testid="stHeader"] {
-        background:var(--paper) !important;
-        color:var(--ink) !important;
-        border:0 !important;
-        outline:0 !important;
-        box-shadow:none !important;
-    }
-    [data-testid="stMainBlockContainer"] { border:0 !important; outline:0 !important; }
-    .stApp::before, .stApp::after { border:0 !important; box-shadow:none !important; }
+    .stApp { background:var(--paper); color:var(--ink); }
+    [data-testid="stHeader"] { background:transparent; }
     .block-container { max-width:1120px; padding-top:2rem; padding-bottom:2rem; }
     h1,h2,h3,p,div,label,button { font-family:'DM Sans',sans-serif; }
     .hero { background:linear-gradient(112deg,#102b39 0%,#164956 64%,#087e83 100%); border-radius:22px; padding:30px 38px 27px; color:#fff; position:relative; overflow:hidden; margin:0 0 19px; box-shadow:0 14px 34px #183b4924; }
@@ -38,7 +28,7 @@ st.markdown(
     .hero p { color:#d3e1e2; font-size:14px; margin:0; }
     .section-title { font-size:18px; font-weight:700; color:var(--ink); margin:0 0 4px; }
     .section-sub { font-size:12px; color:var(--muted); margin:0 0 12px; }
-    div[data-testid="stForm"] { border:0 !important; outline:0 !important; background:#fff; padding:16px 20px 15px; border-radius:17px; box-shadow:0 8px 22px #183b490c; }
+    div[data-testid="stForm"] { border:1px solid #dfe4df; background:#fff; padding:16px 20px 15px; border-radius:17px; box-shadow:0 8px 22px #183b490c; }
     div[data-testid="stForm"] label { color:#35515d; font-size:12px; font-weight:600; }
     div[data-testid="stForm"] [data-baseweb="select"] > div, div[data-testid="stForm"] input { border-radius:9px; }
     div[data-testid="stForm"] [data-testid="stNumberInput"] button { color:var(--sea); }
